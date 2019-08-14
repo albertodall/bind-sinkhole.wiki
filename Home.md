@@ -8,4 +8,4 @@ Since I had already customized all my configuration (Dynamic DNS, DHCP, guest ne
 
 ## Wait a moment: Pi-Hole is great!
 Just to be clear: [Pi-Hole](https://pi-hole.net) is a great project. It works great, and if you don't need any kind of customization, I encourage you try it.
-Instead, if you want to have complete control on your RPZ configuration, or simply you want to try something new, please, follow this project.
+Instead, if you want to have complete control on your RPZ configuration, or you simply want to try something new, please, follow this project.
