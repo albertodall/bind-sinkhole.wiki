@@ -7,5 +7,5 @@ This allow us to "fool" our clients in different ways:
 - We can let the answer pass-through without overriding it.
 
 ### References
-[DNS RPZ](https://dnsrpz.info)
+[DNS RPZ](https://dnsrpz.info)  
 [Wikipedia](https://en.wikipedia.org/wiki/Response_policy_zone)
