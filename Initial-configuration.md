@@ -17,6 +17,7 @@ If you look at the `response-policy` section, you can see that the policy applie
 We can do the same for the blacklist zone, but in this case we have two options:
 1. Let BIND return an [NXDOMAIN](https://tools.ietf.org/html/rfc8020) answer (non-existing domain) to tell the client that the requested domain does not exist.
 2. Fool the client, redirecting it to the endpoint we want. In this case clients always get an address resolution from the DNS, and a [200 OK](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) response from the server, making them believe that the request was successful.
+
 I prefer the second way, so we need something to use as a "global redirect url" for all blacklisted content...
 
 ## Introducing Pixelserv
